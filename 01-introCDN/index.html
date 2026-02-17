@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- React via CDN -->
+    <div id="root"></div>
+
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+
+    <script>
+      const root = ReactDOM.createRoot(document.getElementById("root"));
+
+      //   handle click function
+
+      function handleClick() {
+        alert("dheere se dabayiye naaa");
+        console.log("ho gya bssssss");
+      }
+
+      root.render(
+        React.createElement(
+          "div",
+          null,
+          React.createElement("h1", null, "Hello JS"),
+          React.createElement("p", null, "I am Swayam!!"),
+          React.createElement(
+            "button",
+            { onClick: handleClick },
+            "Dabaiye na bhai",
+          ),
+        ),
+      );
+    </script>
+  </body>
+</html>
